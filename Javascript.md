@@ -1,4 +1,4 @@
-Callbacks
-Prototypes
-Closures
-Algorithms
+Callbacks  
+Prototypes  
+Closures  
+Algorithms  
